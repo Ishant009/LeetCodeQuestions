@@ -129,6 +129,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0205-isomorphic-strings) |
@@ -178,6 +179,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
@@ -237,6 +239,7 @@
 | [0141-linked-list-cycle](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0876-middle-of-the-linked-list) |
 | [0908-middle-of-the-linked-list](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0908-middle-of-the-linked-list) |
@@ -272,4 +275,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0287-find-the-duplicate-number) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Ishant009/LeetCodeQuestions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
