@@ -1,0 +1,20 @@
+class Solution {
+    public boolean searchMatrix(int[][] matrix, int target) {
+        
+        int n = matrix.length;
+        int m = matrix[0].length;
+        int j = m*n-1;
+        int i =0;
+
+        while(i<=j){
+            int mid = (i+j)/2;
+
+            int r = mid/m;
+            int c = mid%m;
+            if(matrix[r][c]==target) return true;
+            else if(matrix[r][c]>target) j = mid-1;
+            else i = mid+1;
+        }
+        return false;
+    }
+}
