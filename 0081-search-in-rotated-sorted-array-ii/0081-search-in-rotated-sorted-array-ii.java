@@ -8,18 +8,20 @@ class Solution {
             int mid = (i+j)/2;
             if(nums[mid]==target){
                 return true;
-            }else if(nums[mid]<target){
-                i = mid+1;
-            }else{
-                j = mid-1;
             }
-            System.out.println(mid);
-            // while(i<nums.length-1 && nums[i]==nums[i+1]){
-            //     i++;
-            // }
-            // while(j>0 && nums[j]==nums[j-1]){
-            //     j--;
-            // }
+            if(target>nums[j]){
+                if(nums[i]<= target && nums[mid]>target){
+                    j=j-1;
+                }else{
+                    i = i+1;
+                }
+            }else{
+                if(nums[j]>=target && nums[mid]<target){
+                    i= mid+1;
+                }else{
+                    j = j-1;
+                }
+            }
             
         }
         return false;
