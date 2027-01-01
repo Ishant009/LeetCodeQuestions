@@ -5,12 +5,10 @@ class Solution {
         int res = Integer.MAX_VALUE;
         while(i<=j){
             int mid = (i+j)/2;
-            
             if(nums[mid]>nums[j]){
                 i = mid+1;
             }else{
                 res = Math.min(res, nums[mid]);
-                // System.out.println(res +"    "+i+"     "+j);
                 j= mid-1;
             }
         }
